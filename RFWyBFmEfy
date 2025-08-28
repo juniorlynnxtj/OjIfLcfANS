@@ -1,0 +1,7 @@
+import random
+
+word_list = ['hello', 'world', 'python', 'programming', 'random', 'coding']
+random.shuffle(word_list)
+
+for word in word_list:
+    print(word)
